@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gallery | Henry Nails</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Montserrat:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-surface-variant": "#524345",
+                    "secondary": "#5e5e5d",
+                    "on-error-container": "#93000a",
+                    "outline-variant": "#d7c1c3",
+                    "error-container": "#ffdad6",
+                    "primary-container": "#a6606b",
+                    "on-primary-fixed": "#3a0915",
+                    "secondary-container": "#e0dfdd",
+                    "rose-gold-lustre": "#D4AF37",
+                    "surface-tint": "#8c4b55",
+                    "primary": "#8a4853",
+                    "on-surface": "#1a1c1a",
+                    "on-secondary-fixed": "#1b1c1b",
+                    "tertiary-fixed": "#d5e5f1",
+                    "inverse-surface": "#2f312f",
+                    "tertiary-fixed-dim": "#b9c9d5",
+                    "primary-fixed": "#ffd9dd",
+                    "outline": "#857374",
+                    "primary-fixed-dim": "#ffb2bc",
+                    "on-error": "#ffffff",
+                    "secondary-fixed-dim": "#c7c6c4",
+                    "surface": "#faf9f6",
+                    "surface-container-highest": "#e3e2e0",
+                    "on-secondary": "#ffffff",
+                    "surface-dim": "#dbdad7",
+                    "surface-container": "#efeeeb",
+                    "on-tertiary": "#ffffff",
+                    "on-tertiary-fixed-variant": "#3a4953",
+                    "on-primary-container": "#fffbff",
+                    "surface-container-low": "#f4f3f1",
+                    "on-background": "#1a1c1a",
+                    "on-tertiary-fixed": "#0e1d26",
+                    "on-tertiary-container": "#fcfcff",
+                    "on-secondary-container": "#626361",
+                    "surface-variant": "#e3e2e0",
+                    "on-primary-fixed-variant": "#70343e",
+                    "tertiary": "#4f5e68",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-fixed-variant": "#464746",
+                    "on-primary": "#ffffff",
+                    "surface-bright": "#faf9f6",
+                    "tertiary-container": "#677782",
+                    "background": "#faf9f6",
+                    "inverse-on-surface": "#f2f1ee",
+                    "error": "#ba1a1a",
+                    "surface-container-high": "#e9e8e5",
+                    "secondary-fixed": "#e3e2e0",
+                    "inverse-primary": "#ffb2bc",
+                    "pearl-finish": "#FBFCF8",
+                    "charcoal-ink": "#1C1E21"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "unit": "8px",
+                    "gutter": "24px",
+                    "margin-desktop": "48px",
+                    "margin-mobile": "16px",
+                    "container-max": "1200px"
+            },
+            "fontFamily": {
+                    "display-lg-mobile": ["Playfair Display"],
+                    "headline-md": ["Playfair Display"],
+                    "headline-sm": ["Playfair Display"],
+                    "body-lg": ["Montserrat"],
+                    "button-text": ["Montserrat"],
+                    "body-md": ["Montserrat"],
+                    "display-lg": ["Playfair Display"],
+                    "label-caps": ["Montserrat"]
+            },
+            "fontSize": {
+                    "display-lg-mobile": ["36px", {"lineHeight": "44px", "fontWeight": "700"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                    "button-text": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { background-color: #FBFCF8; } /* pearl-finish */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(20px);
+            border: 0.5px solid rgba(255, 255, 255, 0.6);
+            box-shadow: 0 10px 30px -10px rgba(138, 72, 83, 0.1);
+        }
+        .masonry-grid {
+            column-count: 1;
+            column-gap: 24px;
+        }
+        @media (min-width: 768px) { .masonry-grid { column-count: 2; } }
+        @media (min-width: 1024px) { .masonry-grid { column-count: 3; } }
+        
+        .masonry-item {
+            break-inside: avoid;
+            margin-bottom: 24px;
+        }
+
+        .soft-3d-hover {
+            transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+            transform-style: preserve-3d;
+        }
+        .soft-3d-hover:hover {
+            transform: translateY(-8px) scale(1.02);
+            box-shadow: 0 20px 40px -15px rgba(212, 175, 55, 0.2);
+        }
+        
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="font-body-md text-on-surface selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopAppBar Navigation -->
+<header class="fixed top-0 w-full z-50 bg-surface/60 backdrop-blur-xl dark:bg-surface-dim/60 border-b border-white/10 shadow-sm shadow-rose-gold-lustre/10">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop h-20 max-w-container-max mx-auto">
+<h1 class="font-display-lg text-headline-sm text-primary-container tracking-tighter italic">Henry Nails</h1>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="font-button-text text-button-text uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Home</a>
+<a class="font-button-text text-button-text uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Services</a>
+<a class="font-button-text text-button-text uppercase tracking-widest text-primary-container border-b-2 border-rose-gold-lustre pb-1" href="#">Gallery</a>
+<a class="font-button-text text-button-text uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">About</a>
+<a class="font-button-text text-button-text uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Contact</a>
+</nav>
+<a class="bg-primary text-on-primary px-6 py-2.5 rounded-full font-button-text text-button-text uppercase tracking-widest shadow-lg shadow-primary/20 active:scale-95 transition-all duration-300 hover:bg-primary-container inline-block" href="/booking">
+                Book Now
+</a>
+</div>
+</header>
+<main class="pt-32 pb-24 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<!-- Header Section -->
+<section class="mb-16 text-center">
+<span class="font-label-caps text-label-caps uppercase text-rose-gold-lustre tracking-[0.2em] mb-4 block">Portfolio</span>
+<h2 class="font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface mb-6">Artistry in Every Detail</h2>
+<p class="font-body-lg text-body-lg text-secondary max-w-2xl mx-auto">Explore our curated collection of bespoke nail designs, from timeless bridal elegance to avant-garde 3D textures.</p>
+</section>
+<!-- Category Filters -->
+<div class="flex flex-wrap justify-center gap-3 mb-12">
+<button class="px-6 py-2 rounded-full border border-rose-gold-lustre bg-rose-gold-lustre text-white font-button-text text-button-text transition-all">All Styles</button>
+<button class="px-6 py-2 rounded-full border border-outline-variant hover:border-rose-gold-lustre transition-all font-button-text text-button-text text-on-surface-variant">Bridal</button>
+<button class="px-6 py-2 rounded-full border border-outline-variant hover:border-rose-gold-lustre transition-all font-button-text text-button-text text-on-surface-variant">Minimalist</button>
+<button class="px-6 py-2 rounded-full border border-outline-variant hover:border-rose-gold-lustre transition-all font-button-text text-button-text text-on-surface-variant">3D Art</button>
+<button class="px-6 py-2 rounded-full border border-outline-variant hover:border-rose-gold-lustre transition-all font-button-text text-button-text text-on-surface-variant">Seasonal</button>
+</div>
+<!-- Masonry Gallery Grid -->
+<div class="masonry-grid">
+<!-- Item 1: Central Piece -->
+<div class="masonry-item group relative">
+<div class="soft-3d-hover glass-card rounded-2xl overflow-hidden p-2">
+<img alt="Featured Gallery Image" class="w-full h-auto rounded-xl object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZQJ9YKwtHk71C2KeT8T0bj24E0gZT0zt1Ly6IlFnV3_JLy69nOpmK4lUi77Wr5LzMS7Wfxb2InzDJUxqWSSg6umVtbs9RJSqA6QGc5r5AG1sPBdsHY530cGIqgDPM80NYZrMnQatYF3muL2nbVKmAhm_XIzaAOm51AW7wrfszO5_HWBG801eOxwrJtp6zlY2ILzb0gYFzfdv-b-d3GeSlTUXJUuLXoFDNFh2kdLdhY-sq0eq2KrIkpxb1JmPfyOHomD9rVYsfaqw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-8 m-2 rounded-xl">
+<span class="font-label-caps text-label-caps text-rose-gold-lustre mb-1">Bridal &amp; Pearl</span>
+<h3 class="font-headline-sm text-white mb-2">The Iridescent Veil</h3>
+<div class="flex items-center gap-2">
+<div class="w-6 h-6 rounded-full bg-primary-fixed"></div>
+<p class="text-white/80 font-body-md text-sm">Artist: Henry</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Item 2: Minimalist -->
+<div class="masonry-item group relative">
+<div class="soft-3d-hover glass-card rounded-2xl overflow-hidden p-2">
+<img alt="Minimalist line art nails" class="w-full h-auto rounded-xl object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAw9HwQK27sid4ScdcJ2ogR0YCEbGawbnJIv816qE5lMYoNOgWGqal9562O--ldaWVUgpTWLOcrwklVvPIubQo5pWcryyJvc6zmejHaPcwF2ybfHZH8TGsricu7sv5OGlECXZwdT8s4msStJeiKWbtLJc8CXx52zZlM1xmU7BIXYH6Q57HzWjbI6TrCj5n-IBWf2HAkI9Lt3ztCCaUpkvhHn0pfaW7F8WwFBd552tgLxJD6pdT9aGRBfxhXRqe0DRIF4FtUIqpp1A"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-8 m-2 rounded-xl">
+<span class="font-label-caps text-label-caps text-rose-gold-lustre mb-1">Minimalist</span>
+<h3 class="font-headline-sm text-white mb-2">Linear Precision</h3>
+<p class="text-white/80 font-body-md text-sm">Artist: Henry</p>
+</div>
+</div>
+</div>
+<!-- Item 3: 3D Art -->
+<div class="masonry-item group relative">
+<div class="soft-3d-hover glass-card rounded-2xl overflow-hidden p-2">
+<img alt="Chrome 3D sculpt nails" class="w-full h-auto rounded-xl object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrK25AtLd85vxiRzsgcPoLK1Rncz3LI54ovA38ceV4OFZ7zodVLfzfVgeXU-Txjt3_JEWfq5jhugomHetTTdolcZD3xzW6nogzkLkYoedsdnE8q_JAfSFWn5KFerNLJxXcAcPvp64GIZgKAqqsmXhmm0KoSSKWNhT_7qvDgaV6OLiWg_zRdngpbjt7cDKnZqOGoQVxP4xrtE2pK30F3axVs0HHoZ3zJUCgwjzw3CD_1p7Z4Vqa_jkMVBP_TWBbNJbiQsgmQK_p7No"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-8 m-2 rounded-xl">
+<span class="font-label-caps text-label-caps text-rose-gold-lustre mb-1">3D Art</span>
+<h3 class="font-headline-sm text-white mb-2">Chrome Sculpt</h3>
+<p class="text-white/80 font-body-md text-sm">Artist: Henry</p>
+</div>
+</div>
+</div>
+<!-- Item 4: Seasonal -->
+<div class="masonry-item group relative">
+<div class="soft-3d-hover glass-card rounded-2xl overflow-hidden p-2">
+<img alt="Pastel colored tip nails" class="w-full h-auto rounded-xl object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlkfJCwzIyj5dmfcznnTWvHVuscwuTTCEcL4iA0kAM4Jb0Xqp9I4u02A5sNEMFoGagNy-TY14A1rZE_TiU7O9sJPuXNTblBlZ1qs4i0qlhTKKj_FfGS7Dc9PXfOxMy8jB7I60bMt4MxyHie_pXZ9Zj72a0UNsAphzGe407l9U2doeTB_Q5h0WoU7bWrICGQsPXlS9cPlP-XgIEWZ6O5KgjMXmy__Fv-qBp_-ZvRP7svFX9CBR0WHXs02TKnTA7e0pFWAI9badWrQ0"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-8 m-2 rounded-xl">
+<span class="font-label-caps text-label-caps text-rose-gold-lustre mb-1">Seasonal</span>
+<h3 class="font-headline-sm text-white mb-2">Pastel Bloom</h3>
+<p class="text-white/80 font-body-md text-sm">Artist: Henry</p>
+</div>
+</div>
+</div>
+<!-- Item 5: High Gloss -->
+<div class="masonry-item group relative">
+<div class="soft-3d-hover glass-card rounded-2xl overflow-hidden p-2">
+<img alt="Deep burgundy gel nails" class="w-full h-auto rounded-xl object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGqpKh5edWA178ulT3g6kS5m4oIXr9i9ECAeYITd8qZqBVKePWZ5oPG_vaFzYVPZUGNEeRzVZzpcdAFVXyVsDQ00N9QA4_toMMZGcJ1WQO3Aa411g3goy9zWqzInNRohEwnJ9uCh3J9PDvDf138EQqUp5tFrfEXruh5_HHPqPZNTe8hQ6T9C5clQgGwHP3CTMazvK1XMCtqn6jdFng7FA8etPbW7w0tIY2yEridNcR-ktw_ZVHJAqI7Blly6R-bHgxYcDBgdK1le8"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-8 m-2 rounded-xl">
+<span class="font-label-caps text-label-caps text-rose-gold-lustre mb-1">Signature</span>
+<h3 class="font-headline-sm text-white mb-2">Burgundy Glass</h3>
+<p class="text-white/80 font-body-md text-sm">Artist: Henry</p>
+</div>
+</div>
+</div>
+<!-- Item 6: Bridal Elegance -->
+<div class="masonry-item group relative">
+<div class="soft-3d-hover glass-card rounded-2xl overflow-hidden p-2">
+<img alt="Bridal manicure with pearl embellishments" class="w-full h-auto rounded-xl object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuClBFhw_nH-ZTJHbWTEj_QQSLKIVdzePI_-3qZj-i1JADd98QR1PkMrN_FtxOmQhMvvi1aq9iXqUXeiKNYToq1al0LlOvrCJEBkXK9Fw2hzFzOqkM7UvxnscGZGztVkKepGthSJCGrmb-IlV2weyHzPmXToOg3z72g3Ujkv-4mynkarvKoEoWyTAt91-epU6TZsUGcdTzx5lLsmggZkB_G4jrqdR1M9Nu-rd_o4Vp3kUmsCu5I0swzKKlussTTrtN_xot1hJOcrouY"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-8 m-2 rounded-xl">
+<span class="font-label-caps text-label-caps text-rose-gold-lustre mb-1">Bridal</span>
+<h3 class="font-headline-sm text-white mb-2">Silk &amp; Pearl</h3>
+<p class="text-white/80 font-body-md text-sm">Artist: Henry</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Pagination / Load More -->
+<div class="mt-16 flex justify-center">
+<button class="flex items-center gap-2 px-10 py-4 glass-card rounded-full font-button-text text-button-text text-primary hover:text-rose-gold-lustre transition-all group">
+                Discover More Styles
+                <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-highest dark:bg-charcoal-ink w-full py-12 px-margin-mobile md:px-margin-desktop">
+<div class="flex flex-col md:flex-row justify-between items-center gap-8 max-w-container-max mx-auto">
+<div class="flex flex-col items-center md:items-start">
+<h2 class="font-display-lg text-headline-sm text-primary-fixed mb-2">Henry Nails</h2>
+<p class="font-body-md text-body-md text-on-surface-variant text-center md:text-left">© 2024 Henry Nails. Artistry in every detail.</p>
+</div>
+<div class="flex gap-6">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">Instagram</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">Facebook</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#">Terms of Service</a>
+</div>
+</div>
+</footer>
+<!-- Interactive script for 3D card tilt effect -->
+<script>
+        document.querySelectorAll('.soft-3d-hover').forEach(card => {
+            card.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                
+                const centerX = rect.width / 2;
+                const centerY = rect.height / 2;
+                
+                const rotateX = (y - centerY) / 20;
+                const rotateY = (centerX - x) / 20;
+                
+                card.style.transform = `translateY(-8px) scale(1.02) rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+            });
+            
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = `translateY(0) scale(1) rotateX(0deg) rotateY(0deg)`;
+            });
+        });
+
+        // Filter functionality simulation
+        const filterButtons = document.querySelectorAll('button[class*="rounded-full border"]');
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterButtons.forEach(b => {
+                    b.classList.remove('bg-rose-gold-lustre', 'text-white');
+                    b.classList.add('border-outline-variant', 'text-on-surface-variant');
+                });
+                btn.classList.add('bg-rose-gold-lustre', 'text-white');
+                btn.classList.remove('border-outline-variant', 'text-on-surface-variant');
+            });
+        });
+    </script>
+</body></html>

@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About &amp; Contact | Henry Nails</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;family=Montserrat:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "on-surface-variant": "#524345",
+                "secondary": "#5e5e5d",
+                "on-error-container": "#93000a",
+                "outline-variant": "#d7c1c3",
+                "error-container": "#ffdad6",
+                "primary-container": "#a6606b",
+                "on-primary-fixed": "#3a0915",
+                "secondary-container": "#e0dfdd",
+                "rose-gold-lustre": "#D4AF37",
+                "surface-tint": "#8c4b55",
+                "primary": "#8a4853",
+                "on-surface": "#1a1c1a",
+                "on-secondary-fixed": "#1b1c1b",
+                "tertiary-fixed": "#d5e5f1",
+                "inverse-surface": "#2f312f",
+                "tertiary-fixed-dim": "#b9c9d5",
+                "primary-fixed": "#ffd9dd",
+                "outline": "#857374",
+                "primary-fixed-dim": "#ffb2bc",
+                "on-error": "#ffffff",
+                "secondary-fixed-dim": "#c7c6c4",
+                "surface": "#faf9f6",
+                "surface-container-highest": "#e3e2e0",
+                "on-secondary": "#ffffff",
+                "surface-dim": "#dbdad7",
+                "surface-container": "#efeeeb",
+                "on-tertiary": "#ffffff",
+                "on-tertiary-fixed-variant": "#3a4953",
+                "on-primary-container": "#fffbff",
+                "surface-container-low": "#f4f3f1",
+                "on-background": "#1a1c1a",
+                "on-tertiary-fixed": "#0e1d26",
+                "on-tertiary-container": "#fcfcff",
+                "on-secondary-container": "#626361",
+                "surface-variant": "#e3e2e0",
+                "on-primary-fixed-variant": "#70343e",
+                "tertiary": "#4f5e68",
+                "surface-container-lowest": "#ffffff",
+                "on-secondary-fixed-variant": "#464746",
+                "on-primary": "#ffffff",
+                "surface-bright": "#faf9f6",
+                "tertiary-container": "#677782",
+                "background": "#faf9f6",
+                "inverse-on-surface": "#f2f1ee",
+                "error": "#ba1a1a",
+                "surface-container-high": "#e9e8e5",
+                "secondary-fixed": "#e3e2e0",
+                "inverse-primary": "#ffb2bc",
+                "pearl-finish": "#FBFCF8",
+                "charcoal-ink": "#1C1E21"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+            },
+            "spacing": {
+                "unit": "8px",
+                "gutter": "24px",
+                "margin-desktop": "48px",
+                "margin-mobile": "16px",
+                "container-max": "1200px"
+            },
+            "fontFamily": {
+                "display-lg": ["Playfair Display"],
+                "headline-md": ["Playfair Display"],
+                "headline-sm": ["Playfair Display"],
+                "body-lg": ["Montserrat"],
+                "button-text": ["Montserrat"],
+                "body-md": ["Montserrat"],
+                "label-caps": ["Montserrat"]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(20px);
+            border: 0.5px solid rgba(255, 255, 255, 0.5);
+            box-shadow: 0 8px 32px 0 rgba(212, 175, 55, 0.08);
+        }
+        .neo-inset {
+            background: #faf9f6;
+            box-shadow: inset 4px 4px 8px #e9e8e5, inset -4px -4px 8px #ffffff;
+        }
+        .glossy-button {
+            background: linear-gradient(135deg, #D4AF37 0%, #8a4853 100%);
+            transition: all 0.3s ease;
+        }
+        .glossy-button:hover {
+            box-shadow: 0 10px 20px -5px rgba(138, 72, 83, 0.4);
+            transform: translateY(-2px);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md selection:bg-rose-gold-lustre/30">
+<!-- TopAppBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/60 backdrop-blur-xl dark:bg-surface-dim/60 border-b border-white/10 shadow-sm shadow-rose-gold-lustre/10">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop h-20 max-w-container-max mx-auto">
+<div class="font-display-lg text-headline-sm text-primary-container tracking-tighter italic">Henry Nails</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-button-text text-button-text uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-300" href="/">Home</a>
+<a class="font-button-text text-button-text uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-300" href="/services">Services</a>
+<a class="font-button-text text-button-text uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-300" href="/gallery">Gallery</a>
+<a class="font-button-text text-button-text uppercase tracking-widest text-primary-container border-b-2 border-rose-gold-lustre pb-1" href="/about">About</a>
+<a class="font-button-text text-button-text uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-300" href="#contact">Contact</a>
+<a class="bg-primary-container text-on-primary-container px-6 py-2 rounded-full font-button-text text-button-text uppercase tracking-widest hover:bg-primary transition-all duration-300 active:scale-95 inline-block" href="/booking">Book Now</a>
+</div>
+<button aria-label="Menu" class="md:hidden text-primary">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Story Section -->
+<section class="relative min-h-[716px] flex items-center overflow-hidden py-20 px-margin-mobile md:px-margin-desktop">
+<div class="absolute inset-0 z-0">
+<img alt="A luxurious, high-end interior of a boutique nail salon in Oxford." class="w-full h-full object-cover opacity-20 scale-105 transition-transform duration-[10s] hover:scale-100" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5N5KUvwSUvMldXARZbmffiqW_VrSoefgt9UjQljDXEjNJ4EEbjTgdlsLhZAYuRaLpm8RC3422CPW6vbup9wZ3YePuSb23pOfcyfKWQ8Hm1tFIXx9C_hed5NJ-j016wzITAUqhNNDIVXubABazYGrbJVy0IxrxYv7BFks2oVQK8jFQyGY-P1ARVVAOGDAhM_IU6edGcnOEJOAOfPVoab-x1BPXPNt9I83eXQycHnvGkvxUH5Qq60UNfaDGtO_-mqgweR3Jc1IOpFs"/>
+</div>
+<div class="max-w-container-max mx-auto w-full grid grid-cols-1 md:grid-cols-12 gap-gutter relative z-10">
+<div class="md:col-span-7 flex flex-col justify-center">
+<span class="font-label-caps text-label-caps text-rose-gold-lustre uppercase tracking-[0.2em] mb-4">Crafting Excellence Since 2012</span>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface mb-8 leading-tight">
+                    The <span class="text-primary italic">Henry Nails</span> Story
+                </h1>
+<div class="glass-panel p-8 md:p-12 rounded-3xl">
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-6 leading-relaxed">
+                        Nestled in the heart of historic Oxford, Henry Nails was founded on a simple philosophy: beauty care is a ritual of artistic expression. We believe that every client deserves a bespoke experience, whether it's through precision nail artistry or our full range of therapeutic beauty services.
+                    </p>
+<p class="font-body-md text-body-md text-secondary leading-relaxed">
+                        Our team of master technicians and beauty experts brings decades of collective expertise in advanced gel techniques, intricate nail art, and holistic skin treatments. From our signature manicures to trend-setting acrylic designs and revitalizing spa treatments, we use only the most premium, hypoallergenic materials to ensure lasting beauty and wellness.
+                    </p>
+</div>
+</div>
+<div class="md:col-span-5 flex items-center justify-center">
+<div class="relative w-full aspect-[4/5] rounded-[40px] overflow-hidden shadow-2xl rotate-3 hover:rotate-0 transition-transform duration-700">
+<img alt="Professional nail artist at work in a bright Oxford studio." class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAiUyuDqAkeeUUkPTA81Ok3_2xHd1O6q7Z9esaSdnNMI_WEjH3sDl59AYxfT5tqnTxATLzJxDG4R8pUP7tSj5w0d5mrIQLGIV031Ylv8tY2cDkijfiqcLNgq3jIlHkL6s2sEXuYbhF9n2r0EAtPh6crTZdl3oa_PE8k3cJUD6CEcaJy5dI06Vj6M-UyTTnbGshgjD0Ec-bLR8O8njM93_8U678ZdnAM1WaeggpMihC04unxQYToh847K-cG6sN91lvX5x4Cm2p--mk"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/30 to-transparent"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Values Bento Grid -->
+<section class="py-24 bg-surface-container-low px-margin-mobile md:px-margin-desktop">
+<div class="max-w-container-max mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline-md text-headline-md text-on-surface">Artistry in Every Detail</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="glass-panel p-10 rounded-3xl flex flex-col items-center text-center transition-all hover:-translate-y-2">
+<div class="w-16 h-16 bg-primary-fixed rounded-2xl flex items-center justify-center mb-6 text-primary">
+<span class="material-symbols-outlined text-4xl">brush</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-4">Bespoke Artistry</h3>
+<p class="text-secondary">Custom-tailored designs and beauty rituals that reflect your unique personality and lifestyle.</p>
+</div>
+<div class="glass-panel p-10 rounded-3xl flex flex-col items-center text-center transition-all hover:-translate-y-2">
+<div class="w-16 h-16 bg-primary-fixed rounded-2xl flex items-center justify-center mb-6 text-primary">
+<span class="material-symbols-outlined text-4xl">verified_user</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-4">Premium Quality</h3>
+<p class="text-secondary">Using the world's finest products and advanced health-focused techniques across all services.</p>
+</div>
+<div class="glass-panel p-10 rounded-3xl flex flex-col items-center text-center transition-all hover:-translate-y-2">
+<div class="w-16 h-16 bg-primary-fixed rounded-2xl flex items-center justify-center mb-6 text-primary">
+<span class="material-symbols-outlined text-4xl">location_on</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm mb-4">Oxford Heritage</h3>
+<p class="text-secondary">Proudly serving the Oxford community with a touch of local elegance and professional care.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact & Location Section -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop" id="contact">
+<div class="max-w-container-max mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+<!-- Contact Form (3D Styled) -->
+<div class="glass-panel p-10 md:p-12 rounded-[40px] relative overflow-hidden">
+<div class="absolute -top-24 -right-24 w-64 h-64 bg-primary/5 rounded-full blur-3xl"></div>
+<h2 class="font-headline-md text-headline-md mb-8">Get in Touch</h2>
+<form action="/api/contact" class="space-y-6" method="POST">
+<div class="space-y-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant px-1" for="full_name">Full Name</label>
+<input class="w-full neo-inset border-none rounded-2xl py-4 px-6 focus:ring-2 focus:ring-primary/20 transition-all outline-none" id="full_name" name="full_name" placeholder="Your Name" required="" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant px-1" for="service">Service Interest</label>
+<select class="w-full neo-inset border-none rounded-2xl py-4 px-6 focus:ring-2 focus:ring-primary/20 transition-all outline-none appearance-none" id="service" name="service">
+<option value="signature">Signature Manicure</option>
+<option value="gel">Gel Extensions</option>
+<option value="art">Bespoke Nail Art</option>
+<option value="pedicure">Pedicure Ritual</option>
+<option value="beauty">Full Beauty Treatment</option>
+<option value="other">Other</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant px-1" for="message">Your Message</label>
+<textarea class="w-full neo-inset border-none rounded-2xl py-4 px-6 focus:ring-2 focus:ring-primary/20 transition-all outline-none" id="message" name="message" placeholder="Tell us how we can pamper you..." rows="4"></textarea>
+</div>
+<button class="w-full glossy-button py-5 rounded-2xl text-on-primary font-button-text text-button-text uppercase tracking-[0.2em] shadow-lg active:scale-95 transition-transform" type="submit">
+                        Send Request
+                    </button>
+</form>
+</div>
+<!-- Location & Info -->
+<div class="space-y-12">
+<div>
+<h2 class="font-headline-md text-headline-md mb-6">Visit Our Sanctuary</h2>
+<div class="space-y-6">
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary text-2xl">pin_drop</span>
+<div>
+<h4 class="font-button-text text-button-text uppercase tracking-widest text-on-surface mb-1">Location</h4>
+<p class="text-secondary">12 High Street, Oxford, OX1 4AB, UK</p>
+</div>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary text-2xl">call</span>
+<div>
+<h4 class="font-button-text text-button-text uppercase tracking-widest text-on-surface mb-1">Phone</h4>
+<p class="text-secondary">+44 (0) 1865 123456</p>
+</div>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary text-2xl">schedule</span>
+<div>
+<h4 class="font-button-text text-button-text uppercase tracking-widest text-on-surface mb-2">Opening Hours</h4>
+<ul class="text-secondary space-y-1">
+<li class="flex justify-between w-64"><span>Mon - Fri:</span> <span class="font-semibold text-on-surface">09:00 - 19:00</span></li>
+<li class="flex justify-between w-64"><span>Saturday:</span> <span class="font-semibold text-on-surface">10:00 - 18:00</span></li>
+<li class="flex justify-between w-64"><span>Sunday:</span> <span class="font-semibold text-on-surface">Closed</span></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<!-- Stylised Map -->
+<div class="relative w-full h-[300px] rounded-[40px] overflow-hidden shadow-xl glass-panel group">
+<div class="absolute inset-0 bg-surface-container-highest flex items-center justify-center">
+<img alt="Map of Oxford location" class="w-full h-full object-cover filter grayscale sepia-[0.3] brightness-95 transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDP1yAW1qsFyA_fiii07yj59hedOYlBkrMzi7nlPT2X7iqLG7I73nwQXT9DCXJZoa7uWyBy13DsVcHOCzyDcqe5eYiI6Dd0sHYRpnosJEzHwgrrXpZguAWcS61r7KDma3Xe-JYYa_xHehH5ej9wvzBtSCxrsYllf4NcRmuIGiLplB8yOu9hx4aPtQXYiSSM3cjSUkDjL2zXe8HKUefCy0g81_Sh5pdj29L7DpwNPrhX2ZcYd3yz5WBjp8rMz6a5UA10NrDOc_81eeY"/>
+<div class="absolute inset-0 bg-primary/10 mix-blend-multiply"></div>
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
+<span class="material-symbols-outlined text-primary text-5xl drop-shadow-lg" style="font-variation-settings: 'FILL' 1;">location_on</span>
+<div class="absolute -inset-4 bg-primary/20 rounded-full animate-ping"></div>
+</div>
+</div>
+<div class="absolute bottom-6 left-6 right-6 p-4 glass-panel rounded-2xl flex justify-between items-center">
+<span class="text-sm font-semibold">12 High Street, Oxford</span>
+<a class="text-primary text-sm flex items-center gap-1 font-bold" href="https://maps.google.com/?q=12+High+Street+Oxford" target="_blank">Directions <span class="material-symbols-outlined text-sm">open_in_new</span></a>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-highest dark:bg-charcoal-ink w-full py-12 px-margin-desktop">
+<div class="flex flex-col md:flex-row justify-between items-center gap-8 max-w-container-max mx-auto">
+<div class="flex flex-col items-center md:items-start">
+<div class="font-display-lg text-headline-sm text-primary-fixed mb-2">Henry Nails</div>
+<p class="font-body-md text-body-md text-on-surface-variant">© 2024 Henry Nails. Artistry in every detail.</p>
+</div>
+<div class="flex gap-8">
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="/privacy">Privacy Policy</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="/terms">Terms of Service</a>
+<div class="flex gap-4 ml-4">
+<a aria-label="Instagram" class="w-10 h-10 rounded-full glass-panel flex items-center justify-center hover:text-rose-gold-lustre transition-all" href="https://instagram.com">
+<span class="material-symbols-outlined">camera</span>
+</a>
+<a aria-label="Facebook" class="w-10 h-10 rounded-full glass-panel flex items-center justify-center hover:text-rose-gold-lustre transition-all" href="https://facebook.com">
+<span class="material-symbols-outlined">public</span>
+</a>
+</div>
+</div>
+</div>
+</footer>
+<script>
+    // Micro-interaction for form inputs
+    const inputs = document.querySelectorAll('input, select, textarea');
+    inputs.forEach(input => {
+        input.addEventListener('focus', () => {
+            const label = input.parentElement.querySelector('label');
+            if (label) label.classList.add('text-primary');
+        });
+        input.addEventListener('blur', () => {
+            const label = input.parentElement.querySelector('label');
+            if (label) label.classList.remove('text-primary');
+        });
+    });
+
+    // Simple scroll observer for entrance animations
+    const observerOptions = {
+        threshold: 0.1
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('opacity-100', 'translate-y-0');
+                entry.target.classList.remove('opacity-0', 'translate-y-10');
+            }
+        });
+    }, observerOptions);
+
+    document.querySelectorAll('section > div').forEach(el => {
+        el.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+        observer.observe(el);
+    });
+</script>
+</body></html>

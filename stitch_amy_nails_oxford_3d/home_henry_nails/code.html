@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Henry Nails | Artistry in Every Detail</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,700&amp;family=Montserrat:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "on-surface-variant": "#524345",
+                "secondary": "#5e5e5d",
+                "on-error-container": "#93000a",
+                "outline-variant": "#d7c1c3",
+                "error-container": "#ffdad6",
+                "primary-container": "#a6606b",
+                "on-primary-fixed": "#3a0915",
+                "secondary-container": "#e0dfdd",
+                "rose-gold-lustre": "#D4AF37",
+                "surface-tint": "#8c4b55",
+                "primary": "#8a4853",
+                "on-surface": "#1a1c1a",
+                "on-secondary-fixed": "#1b1c1b",
+                "tertiary-fixed": "#d5e5f1",
+                "inverse-surface": "#2f312f",
+                "tertiary-fixed-dim": "#b9c9d5",
+                "primary-fixed": "#ffd9dd",
+                "outline": "#857374",
+                "primary-fixed-dim": "#ffb2bc",
+                "on-error": "#ffffff",
+                "secondary-fixed-dim": "#c7c6c4",
+                "surface": "#faf9f6",
+                "surface-container-highest": "#e3e2e0",
+                "on-secondary": "#ffffff",
+                "surface-dim": "#dbdad7",
+                "surface-container": "#efeeeb",
+                "on-tertiary": "#ffffff",
+                "on-tertiary-fixed-variant": "#3a4953",
+                "on-primary-container": "#fffbff",
+                "surface-container-low": "#f4f3f1",
+                "on-background": "#1a1c1a",
+                "on-tertiary-fixed": "#0e1d26",
+                "on-tertiary-container": "#fcfcff",
+                "on-secondary-container": "#626361",
+                "surface-variant": "#e3e2e0",
+                "on-primary-fixed-variant": "#70343e",
+                "tertiary": "#4f5e68",
+                "surface-container-lowest": "#ffffff",
+                "on-secondary-fixed-variant": "#464746",
+                "on-primary": "#ffffff",
+                "surface-bright": "#faf9f6",
+                "tertiary-container": "#677782",
+                "background": "#faf9f6",
+                "inverse-on-surface": "#f2f1ee",
+                "error": "#ba1a1a",
+                "surface-container-high": "#e9e8e5",
+                "secondary-fixed": "#e3e2e0",
+                "inverse-primary": "#ffb2bc",
+                "pearl-finish": "#FBFCF8",
+                "charcoal-ink": "#1C1E21"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+            },
+            "spacing": {
+                "unit": "8px",
+                "gutter": "24px",
+                "margin-desktop": "48px",
+                "margin-mobile": "16px",
+                "container-max": "1200px"
+            },
+            "fontFamily": {
+                "display-lg-mobile": ["Playfair Display"],
+                "headline-md": ["Playfair Display"],
+                "headline-sm": ["Playfair Display"],
+                "body-lg": ["Montserrat"],
+                "button-text": ["Montserrat"],
+                "body-md": ["Montserrat"],
+                "display-lg": ["Playfair Display"],
+                "label-caps": ["Montserrat"]
+            },
+            "fontSize": {
+                "display-lg-mobile": ["36px", {"lineHeight": "44px", "fontWeight": "700"}],
+                "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                "body-lg": ["18px", {"lineHeight": "28px", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                "button-text": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+      .glass-card {
+        background: rgba(255, 255, 255, 0.25);
+        backdrop-filter: blur(25px) saturate(180%);
+        -webkit-backdrop-filter: blur(25px) saturate(180%);
+        border: 1px solid rgba(255, 255, 255, 0.4);
+        box-shadow: 0 12px 40px 0 rgba(138, 72, 83, 0.15);
+      }
+      
+      .enhanced-glass {
+        background: rgba(255, 255, 255, 0.15);
+        backdrop-filter: blur(40px) saturate(200%);
+        -webkit-backdrop-filter: blur(40px) saturate(200%);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        box-shadow: 0 20px 60px 0 rgba(0, 0, 0, 0.1);
+      }
+
+      .neomorph-button {
+        background: linear-gradient(135deg, #D4AF37 0%, #8a4853 100%);
+        box-shadow: 4px 4px 12px rgba(138, 72, 83, 0.4), -2px -2px 8px rgba(255, 255, 255, 0.6);
+        transition: all 0.3s ease;
+      }
+      
+      .neomorph-button:hover {
+        box-shadow: 6px 6px 18px rgba(138, 72, 83, 0.5), -2px -2px 8px rgba(255, 255, 255, 0.7);
+        filter: brightness(1.1);
+      }
+
+      .neomorph-button:active {
+        box-shadow: inset 2px 2px 5px rgba(0,0,0,0.2);
+        transform: scale(0.98);
+      }
+
+      .shimmer {
+        background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.4), transparent);
+        background-size: 200% 100%;
+        animation: shimmer 4s infinite linear;
+      }
+
+      @keyframes shimmer {
+        0% { background-position: -200% 0; }
+        100% { background-position: 200% 0; }
+      }
+
+      .text-glow {
+        text-shadow: 0 0 20px rgba(212, 175, 55, 0.4);
+      }
+
+      .floating {
+        animation: floating 6s ease-in-out infinite;
+      }
+
+      @keyframes floating {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-10px); }
+      }
+
+      .rose-gold-gradient {
+        background: linear-gradient(45deg, #f3e5f5, #fce4ec, #fff8e1);
+      }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md overflow-x-hidden">
+<!-- Top Navigation -->
+<nav class="fixed top-0 w-full z-50 bg-surface/60 backdrop-blur-xl border-b border-white/20 shadow-sm shadow-rose-gold-lustre/10">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop h-20 max-w-container-max mx-auto">
+<a class="font-display-lg text-headline-sm text-primary-container tracking-tighter italic" href="#">
+            Henry Nails
+        </a>
+<div class="hidden md:flex items-center space-x-8">
+<a class="font-button-text text-button-text uppercase tracking-widest text-primary-container border-b-2 border-rose-gold-lustre pb-1" href="#">Home</a>
+<a class="font-button-text text-button-text uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-300" href="#services">Services</a>
+<a class="font-button-text text-button-text uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-300" href="#gallery">Gallery</a>
+<a class="font-button-text text-button-text uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-300" href="#about">About</a>
+<a class="font-button-text text-button-text uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-300" href="#contact">Contact</a>
+</div>
+<a class="neomorph-button px-6 py-2.5 rounded-full text-white font-button-text uppercase tracking-widest text-xs flex items-center justify-center" href="/booking">
+            Book Now
+        </a>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative h-[90vh] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Luxurious Nail Salon Interior" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpiClCuM4ZAHRPhgIRaQVEYp79WFyzq8fayxJI-jXNlOk3coHAakkkyZm60ajPc61lXQlQnEJWYIRWjXdhIu6Y17Zho4hs_nYiwiFYD-TOfTDxS8M56NUapBDMPXQVLMcpHLgozVP9VyxnZKgHOhheJO88a4ux6YzBM6yAAEZfi5J0oqkWiupVfDErRjILOwA-srQ5U9I_IulUXr_CqfusyQ7fN6cEZmiy6sNJiwOz-Yjw0_K7zf2WAPZ8MVJyZZ7bXX3Sdunlly0"/>
+<div class="absolute inset-0 bg-black/10"></div>
+</div>
+<!-- Subtle Rose Gold Shimmer Overlay -->
+<div class="absolute inset-0 pointer-events-none opacity-20 shimmer"></div>
+<div class="relative z-10 enhanced-glass p-12 md:p-20 rounded-[3rem] max-w-4xl mx-margin-mobile text-center">
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-on-primary-fixed mb-6 leading-tight text-glow">
+                Artistry at Your Fingertips
+            </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-2xl mx-auto">
+                Welcome to Henry Nails. Experience the pinnacle of nail couture and luxury beauty in Oxford's most refined sanctuary. Where precision meets passion.
+            </p>
+<div class="flex flex-col sm:flex-row gap-6 justify-center">
+<a class="neomorph-button px-10 py-4 rounded-full text-white font-button-text uppercase tracking-widest shadow-lg hover:scale-105 transition-all text-center" href="/booking">
+                    Book Your Session
+                </a>
+<a class="px-10 py-4 rounded-full border border-rose-gold-lustre text-primary font-button-text uppercase tracking-widest hover:bg-white/30 transition-all text-center flex items-center justify-center" href="#services">
+                    View Menu
+                </a>
+</div>
+</div>
+</section>
+<!-- Services Highlight -->
+<section class="py-24 bg-surface-container-lowest relative overflow-hidden" id="services">
+<div class="absolute -top-24 -left-24 w-96 h-96 bg-primary-fixed/20 rounded-full blur-[120px] -z-0"></div>
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop relative z-10">
+<div class="text-center mb-16">
+<h2 class="font-headline-md text-headline-md text-primary mb-4 italic">Bespoke Rituals</h2>
+<p class="font-body-md text-on-surface-variant">Elevating the standard of professional nail and beauty care at Henry Nails</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Card 1: Nails -->
+<div class="glass-card p-8 rounded-2xl flex flex-col items-center text-center group hover:-translate-y-2 transition-transform duration-500">
+<div class="w-16 h-16 rounded-full bg-primary-fixed mb-6 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl">palette</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-4">Nail Extensions</h3>
+<p class="font-body-md text-on-surface-variant mb-6">Expertly sculpted extensions using hard gel or acrylic for elegant length and strength.</p>
+<a class="text-rose-gold-lustre font-label-caps tracking-widest group-hover:underline" href="/booking">Book Now</a>
+</div>
+<!-- Card 2: Hands & Feet -->
+<div class="glass-card p-8 rounded-2xl flex flex-col items-center text-center group hover:-translate-y-2 transition-transform duration-500">
+<div class="w-16 h-16 rounded-full bg-primary-fixed mb-6 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl">spa</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-4">Mani &amp; Pedi</h3>
+<p class="font-body-md text-on-surface-variant mb-6">Rejuvenating manicures and therapeutic pedicures focusing on skin health and polish perfection.</p>
+<a class="text-rose-gold-lustre font-label-caps tracking-widest group-hover:underline" href="/booking">Book Now</a>
+</div>
+<!-- Card 3: Beauty -->
+<div class="glass-card p-8 rounded-2xl flex flex-col items-center text-center group hover:-translate-y-2 transition-transform duration-500">
+<div class="w-16 h-16 rounded-full bg-primary-fixed mb-6 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl">face</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-4">Facials &amp; Lashes</h3>
+<p class="font-body-md text-on-surface-variant mb-6">Customized skin rituals and meticulous lash enhancements for a radiant, effortless look.</p>
+<a class="text-rose-gold-lustre font-label-caps tracking-widest group-hover:underline" href="/booking">Book Now</a>
+</div>
+<!-- Card 4: Body -->
+<div class="glass-card p-8 rounded-2xl flex flex-col items-center text-center group hover:-translate-y-2 transition-transform duration-500">
+<div class="w-16 h-16 rounded-full bg-primary-fixed mb-6 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl">flare</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-4">Tan &amp; Waxing</h3>
+<p class="font-body-md text-on-surface-variant mb-6">Seamless spray tans and professional waxing services for smooth, sun-kissed perfection.</p>
+<a class="text-rose-gold-lustre font-label-caps tracking-widest group-hover:underline" href="/booking">Book Now</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Experience Section -->
+<section class="py-24 relative overflow-hidden" id="about">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid md:grid-cols-2 gap-16 items-center">
+<div class="relative">
+<div class="aspect-square rounded-[3rem] overflow-hidden shadow-2xl z-10 relative border-4 border-white/50">
+<img alt="Premium Experience at Henry Nails" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHHMNU6leTSEDVzkPPQ_GWwNjaixzQUNWMLfzSskA0ApGeuv9CguoDvSkE8WZUaaf1zLo1czSP1GyzVJshcOPIVIz-CGXtZBUAyMLM0JXE25l5Fa4Rgr6-N2Y4y2VDqm7e5Qr6MV6iPz7GpDaGOnEq_R_oLK397dTDBOn6xkbSr3MljuiF0RX4_Vo5Oar-b70yz_cKsHWevTsYyRGMAkSKUuRTWITNgckW2NVyBGdNz9nLItaqi0ZocB1eWhEUliXtoXOyfei5fJg"/>
+</div>
+<div class="absolute -bottom-8 -right-8 w-64 h-64 bg-primary-fixed rounded-full blur-[80px] -z-10 opacity-60"></div>
+<!-- Extra Shimmer Element -->
+<div class="absolute -top-10 -left-10 w-32 h-32 shimmer opacity-30 rounded-full blur-2xl"></div>
+</div>
+<div>
+<span class="font-label-caps text-rose-gold-lustre tracking-[0.3em] uppercase block mb-4">The Atmosphere</span>
+<h2 class="font-display-lg text-headline-md md:text-display-lg text-primary mb-8">Uncompromising Quality &amp; Serenity</h2>
+<p class="font-body-lg text-on-surface-variant mb-8 leading-relaxed">
+                    Step away from the bustle of Oxford into Henry Nails, a curated space of calm and holistic beauty. Every detail, from our premium polishes to our advanced skincare rituals, is designed to pamper your senses while we perfect your aesthetic.
+                </p>
+<ul class="space-y-4 mb-10">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-rose-gold-lustre" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md">Sustainably sourced premium products</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-rose-gold-lustre" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md">Highly skilled artisan technicians</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-rose-gold-lustre" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-body-md">Clinical-grade sanitation standards</span>
+</li>
+</ul>
+<button class="neomorph-button px-12 py-4 rounded-full text-white font-button-text uppercase tracking-widest">Our Story</button>
+</div>
+</div>
+</section>
+<!-- Gallery Preview -->
+<section class="py-24 bg-surface-container-high" id="gallery">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+<div>
+<h2 class="font-headline-md text-headline-md text-primary italic mb-4">The Portfolio</h2>
+<p class="font-body-md text-on-surface-variant">A showcase of precision and creative expression by Henry Nails.</p>
+</div>
+<a class="font-button-text text-primary flex items-center gap-2 group" href="#">
+                    VIEW FULL GALLERY 
+                    <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<div class="lg:col-span-2 group relative overflow-hidden rounded-3xl h-[400px]">
+<img alt="Nail Art Showcase" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZQJ9YKwtHk71C2KeT8T0bj24E0gZT0zt1Ly6IlFnV3_JLy69nOpmK4lUi77Wr5LzMS7Wfxb2InzDJUxqWSSg6umVtbs9RJSqA6QGc5r5AG1sPBdsHY530cGIqgDPM80NYZrMnQatYF3muL2nbVKmAhm_XIzaAOm51AW7wrfszO5_HWBG801eOxwrJtp6zlY2ILzb0gYFzfdv-b-d3GeSlTUXJUuLXoFDNFh2kdLdhY-sq0eq2KrIkpxb1JmPfyOHomD9rVYsfaqw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-8">
+<p class="text-white font-headline-sm">Signature Art Collections</p>
+</div>
+</div>
+<div class="space-y-6">
+<div class="group relative overflow-hidden rounded-3xl h-[188px] bg-rose-gold-lustre/10 flex items-center justify-center border border-rose-gold-lustre/20">
+<div class="text-center p-6">
+<span class="font-display-lg text-headline-md text-primary block">2k+</span>
+<span class="font-label-caps text-on-surface-variant">Happy Clients</span>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-3xl h-[188px] glass-card p-6 flex flex-col justify-center border border-white/40">
+<div class="flex gap-1 text-rose-gold-lustre mb-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md italic text-on-surface">"The attention to detail at Henry Nails is simply unmatched."</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter / CTA -->
+<section class="py-24" id="booking">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="neomorph-button p-16 rounded-[3rem] text-center text-white relative overflow-hidden border border-white/20">
+<div class="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full -translate-y-1/2 translate-x-1/2 blur-3xl"></div>
+<div class="absolute inset-0 pointer-events-none opacity-10 shimmer"></div>
+<div class="relative z-10">
+<h2 class="font-display-lg text-headline-md md:text-display-lg mb-6">Ready to shine?</h2>
+<p class="font-body-lg mb-10 opacity-90 max-w-xl mx-auto">Join our inner circle for exclusive updates, style tips, and priority booking access at Henry Nails.</p>
+<form class="flex flex-col md:flex-row gap-4 max-w-lg mx-auto" onsubmit="event.preventDefault();">
+<input class="flex-1 bg-white/20 border-white/30 rounded-full px-8 py-4 focus:ring-rose-gold-lustre placeholder:text-white/60 text-white" placeholder="Email Address" type="email"/>
+<button class="bg-white text-primary px-10 py-4 rounded-full font-button-text uppercase tracking-widest hover:bg-pearl-finish transition-colors">Subscribe</button>
+</form>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-highest dark:bg-charcoal-ink w-full py-12 px-margin-desktop">
+<div class="flex flex-col md:flex-row justify-between items-center gap-8 max-w-container-max mx-auto">
+<div class="text-center md:text-left">
+<p class="font-display-lg text-headline-sm text-primary-fixed mb-2">Henry Nails</p>
+<p class="font-body-md text-on-surface-variant">© 2024 Henry Nails. Artistry in every detail.</p>
+</div>
+<div class="flex gap-8">
+<a class="font-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="font-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Terms of Service</a>
+<a class="font-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Instagram</a>
+<a class="font-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Facebook</a>
+</div>
+</div>
+</footer>
+<!-- Floating Action Button -->
+<a class="fixed bottom-8 right-8 z-50 neomorph-button w-16 h-16 rounded-full flex items-center justify-center text-white shadow-2xl floating" href="/booking">
+<span class="material-symbols-outlined text-3xl">calendar_month</span>
+</a>
+<script>
+    // Subtle scroll reveal effect
+    const observerOptions = {
+        threshold: 0.1
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('opacity-100', 'translate-y-0');
+                entry.target.classList.remove('opacity-0', 'translate-y-10');
+            }
+        });
+    }, observerOptions);
+
+    document.querySelectorAll('section > div').forEach(el => {
+        el.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+        observer.observe(el);
+    });
+</script>
+</body></html>
